@@ -1,0 +1,6 @@
+{
+  "name": "Terminal Quiz Application",
+  "description": "A simple, beginner-friendly terminal-based Quiz Application using Python and SQLite with rich topics spanning Python, SQL, DSA, Aptitude, and Verbal Ability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
